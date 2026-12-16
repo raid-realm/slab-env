@@ -1,0 +1,8 @@
+# raid-realm/slab-env
+*.tar.gz
+.env
+tmp/
+*.bak
+.DS_Store
+*.swo
+.cache/
